@@ -18,7 +18,7 @@ body:
     id: dependent-mods
     attributes:
       label: Mods using Stope
-      description: Which of my mods you have installed alongside Stope (Ancient Trees, Beneficiate, Delver's Tally, Elsewood, Strength In Numbers, TrailWright).
+      description: Which of my mods you have installed alongside Stope (Ancient Trees, Beneficiate, Delver's Tally, Elsewood, Outcrop, Strength In Numbers, TrailWright).
     validations:
       required: false
   - type: dropdown

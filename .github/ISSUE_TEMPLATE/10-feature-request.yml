@@ -15,6 +15,7 @@ body:
         - Outcrop
         - Stope
         - Strength In Numbers
+        - Sure Footing
         - TrailWright
     validations:
       required: true

@@ -11,6 +11,7 @@ Bug reports and feature requests for KillenCraft Minecraft mods.
 - [Strength In Numbers](https://www.curseforge.com/minecraft/mc-mods/strength-in-numbers)
 - [Sure Footing](https://www.curseforge.com/minecraft/mc-mods/sure-footing)
 - [TrailWright](https://www.curseforge.com/minecraft/mc-mods/trailwright)
+- [Upcast](https://www.curseforge.com/minecraft/mc-mods/upcast)
 
 ## Reporting a bug
 
@@ -23,7 +24,7 @@ Bug reports and feature requests for KillenCraft Minecraft mods.
 
 | Label                                                                                     | Meaning                                  |
 | ----------------------------------------------------------------------------------------- | ---------------------------------------- |
-| `Ancient Trees`, `Beneficiate`, `Delver's Tally`, `Elsewood`, `Outcrop`, `Stope`, `Strength In Numbers`, `Sure Footing`, `TrailWright` | Which mod the issue is about |
+| `Ancient Trees`, `Beneficiate`, `Delver's Tally`, `Elsewood`, `Outcrop`, `Stope`, `Strength In Numbers`, `Sure Footing`, `TrailWright`, `Upcast` | Which mod the issue is about |
 | `bug`                                                                                     | Something is broken                      |
 | `enhancement`                                                                             | Feature request                          |
 | `compat`                                                                                  | Conflict or interaction with another mod |

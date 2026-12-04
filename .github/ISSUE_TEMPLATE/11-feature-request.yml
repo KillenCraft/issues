@@ -17,6 +17,7 @@ body:
         - Strength In Numbers
         - Sure Footing
         - TrailWright
+        - Upcast
     validations:
       required: true
   - type: textarea

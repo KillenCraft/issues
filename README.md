@@ -6,6 +6,7 @@ Bug reports and feature requests for KillenCraft Minecraft mods.
 - [Beneficiate](https://www.curseforge.com/minecraft/mc-mods/beneficiate)
 - [Delver's Tally](https://www.curseforge.com/minecraft/mc-mods/delvers-tally)
 - [Elsewood](https://www.curseforge.com/minecraft/mc-mods/elsewood)
+- [Munroe](https://www.curseforge.com/minecraft/mc-mods/munroe)
 - [Outcrop](https://www.curseforge.com/minecraft/mc-mods/outcrop)
 - [Stope](https://www.curseforge.com/minecraft/mc-mods/stope)
 - [Strength In Numbers](https://www.curseforge.com/minecraft/mc-mods/strength-in-numbers)
@@ -24,7 +25,7 @@ Bug reports and feature requests for KillenCraft Minecraft mods.
 
 | Label                                                                                     | Meaning                                  |
 | ----------------------------------------------------------------------------------------- | ---------------------------------------- |
-| `Ancient Trees`, `Beneficiate`, `Delver's Tally`, `Elsewood`, `Outcrop`, `Stope`, `Strength In Numbers`, `Sure Footing`, `TrailWright`, `Upcast` | Which mod the issue is about |
+| `Ancient Trees`, `Beneficiate`, `Delver's Tally`, `Elsewood`, `Munroe`, `Outcrop`, `Stope`, `Strength In Numbers`, `Sure Footing`, `TrailWright`, `Upcast` | Which mod the issue is about |
 | `bug`                                                                                     | Something is broken                      |
 | `enhancement`                                                                             | Feature request                          |
 | `compat`                                                                                  | Conflict or interaction with another mod |

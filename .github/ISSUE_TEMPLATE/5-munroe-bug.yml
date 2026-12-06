@@ -1,7 +1,7 @@
-name: "Bug report: Stope"
-description: Crashes or errors in the Stope library, or problems with its settings screens.
-title: "[Stope] "
-labels: ["Stope", "bug", "needs-triage"]
+name: "Bug report: Munroe"
+description: A charge that does not go off, a tunnel blasted the wrong way or the wrong size, broken blocks that do not drop, or a crash.
+title: "[Munroe] "
+labels: ["Munroe", "bug", "needs-triage"]
 body:
   - type: markdown
     attributes:
@@ -10,17 +10,17 @@ body:
   - type: input
     id: mod-version
     attributes:
-      label: Stope version
-      placeholder: "e.g. 2.0.1"
+      label: Munroe version
+      placeholder: "e.g. 0.1.0"
     validations:
       required: true
   - type: input
-    id: dependent-mods
+    id: stope-version
     attributes:
-      label: Mods using Stope
-      description: Which of my mods you have installed alongside Stope (Ancient Trees, Beneficiate, Delver's Tally, Elsewood, Outcrop, Strength In Numbers, Sure Footing, TrailWright, Upcast).
+      label: Stope version
+      placeholder: "e.g. 2.17.0"
     validations:
-      required: false
+      required: true
   - type: dropdown
     id: mc-version
     attributes:
@@ -45,7 +45,7 @@ body:
     attributes:
       label: Loader version
       description: Fabric Loader and Fabric API versions, or Forge version.
-      placeholder: "Fabric Loader 0.16.x, Fabric API 0.92.x / Forge 47.x"
+      placeholder: "Fabric Loader 0.20.x, Fabric API 0.92.x / Forge 47.x"
     validations:
       required: true
   - type: dropdown

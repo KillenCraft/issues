@@ -1,7 +1,7 @@
-name: "Bug report: Kith"
-description: Pets, levels, talents, orders, Pet Beds, or the Pet Ledger behaving wrongly, or a crash with Kith installed.
-title: "[Kith] "
-labels: ["Kith", "bug", "needs-triage"]
+name: "Bug report: Kith & Kin"
+description: Pets, levels, talents, orders, Pet Beds, or the Pet Ledger behaving wrongly, or a crash with Kith & Kin installed.
+title: "[Kith & Kin] "
+labels: ["Kith & Kin", "bug", "needs-triage"]
 body:
   - type: markdown
     attributes:
@@ -10,7 +10,7 @@ body:
   - type: input
     id: mod-version
     attributes:
-      label: Kith version
+      label: Kith & Kin version
       placeholder: "e.g. 1.0.0"
     validations:
       required: true
